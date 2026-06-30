@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5g0189/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5g0189/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 上清太上黃素四十四方經
+  date: '2015-08-29 02:59:44.862894'
+  source:
+    repository: kanripo
+    path: KR5g0189
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5g0189_000-ZTDZ.yaml, hash: 'sha256:02e2007370830bc313fffad7519e8ff4e9641351c28af5a1ad15749b840ab72f'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5g0189_000-ZTDZ.markers.yaml, hash: 'sha256:11210bb2e95fa6346f69da497996b909c10b2c2c54388da52b92b7d6cd3eb208'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5g0189_SJB_000-340073a
+    span:
+    - body
+    - 0
+    - 6425
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:19692f020c3b88bc92d820e427c827f8f783a6d27540379e0f4c130a8e5150b9

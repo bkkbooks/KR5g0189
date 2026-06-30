@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5g0189/HFL/v1
+canonical_location: https://kanripo.org/bkk/KR5g0189/HFL/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 上清太上黃素四十四方經
+  date: '2015-08-29 02:59:44.862894'
+  source:
+    repository: kanripo
+    path: KR5g0189
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+  edition:
+    short: HFL
+    label: 【正統道藏・涵芬樓版】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5g0189_000-HFL.yaml, hash: 'sha256:7cc78820655c4d48b5e0671bc1f0db982c5731f384313252843bb5016804b5c2'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5g0189_000-HFL.markers.yaml, hash: 'sha256:1e5aa38e0f47e9bb372c2be03795ae739dc7987fd4054356ba12d71248835ff4'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5g0189_HFL_000-001a
+    span:
+    - body
+    - 0
+    - 6425
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:eca5c61686f5f73f9fbbf860259208b20433b4b610006215dfbe8219c4217a3c
